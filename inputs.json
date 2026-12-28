@@ -1,0 +1,40 @@
+{
+  "note": "Averages by truck class and month for one open pit mine. No truck, driver, shovel or route identifiers.",
+  "classes": ["55 t", "90 t I", "90 t II", "90 t III"],
+  "payload_t": [55, 90, 90, 90],
+  "table1_2023": {
+    "calendar_hours_per_year": 8784,
+    "trucks": [26.6, 18.1, 6, 21],
+    "availability": [0.71, 0.76, 0.79, 0.92],
+    "utilisation": [0.70, 0.76, 0.77, 0.80],
+    "working_hours_per_truck_year": [4395, 5118, 5322, 6427],
+    "distance_km": [1.96, 1.76, 2.13, 3.01],
+    "speed_kmh": [17.8, 18.7, 22.4, 22.7],
+    "output_thousand_m3_per_truck_year": [314, 608, 636, 617]
+  },
+  "plan_norms_2024": {
+    "working_hours_per_truck_year": [5253, 6039, 4831, 7407],
+    "distance_km": [3.01, 3.01, 3.01, 3.01],
+    "speed_kmh": [17.8, 18.3, 17.6, 17.8],
+    "output_thousand_m3_per_truck_year": [223, 470, 310, 670]
+  },
+  "table2_availability_2023_jan_aug": [
+    [0.70, 0.65, 0.71, 0.73, 0.67, 0.66, 0.72, 0.66],
+    [0.75, 0.73, 0.76, 0.70, 0.73, 0.72, 0.80, 0.78],
+    [0.88, 0.82, 0.79, 0.81, 0.81, 0.79, 0.82, 0.68],
+    [0.89, 0.97, 1.00, 0.99, 1.00, 0.98, 1.00, 0.92]
+  ],
+  "table4_2023_jan_aug": {
+    "volume_thousand_m3": [3093, 2401, 3110, 3067, 3093, 2995, 3093, 2688],
+    "haulage_work_thousand_t_km": [14833, 14629, 16969, 16380, 17828, 15616, 15448, 15158],
+    "mean_distance_km": [1.95, 2.28, 2.14, 2.14, 2.30, 2.02, 2.03, 2.09],
+    "t_km_per_worked_truck_hour": [472, 470, 472, 470, 479, 430, 419, 427]
+  },
+  "schedule_2024": {
+    "trucks_constant_classes": [22, 18, 6],
+    "trucks_class_III_by_month": [21, 23, 28, 28, 28, 28, 28, 28, 28, 30, 30, 30]
+  },
+  "plan_million_m3": 37.0,
+  "limit_drilling_blasting_million_m3": 35.9,
+  "design_distance_km": 3.0
+}
